@@ -33,6 +33,26 @@ export const Configuration = Helper.SPConfig({
     }
 });
 ```
+
+### Script Block Code
+```js
+// Create a script element to load this solution
+var s = document.createElement("script");
+s.src = "/clientsideassets/sp-banner/sp-banner.js";
+document.head.appendChild(s);
+
+// Use the SharePoint Script on Demand (SP.SOD) library to wait for the script to be loaded
+SP.SOD.executeOrDelayUntilScriptLoaded(function() {
+    // Create an element to render the banner to
+    var el=document.createElement("div");
+
+    // Add the banner element as the first element on the page
+    document.body.insertBefore(el, document.body.firstChild);
+
+    // Render the banner
+    SPBanner(el);
+}, "sp-banner");
+```
 _Please note that the url to the ```ScriptBlock``` will need to be updated to the target SP library containing the file._
 
 ### [[Next Step|Step 6]]
