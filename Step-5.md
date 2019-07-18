@@ -33,5 +33,6 @@ export const Configuration = Helper.SPConfig({
     }
 });
 ```
+_Please note that the url to the ```ScriptBlock``` will need to be updated to the target SP library containing the file._
 
 ### [[Next Step|Step 6]]
