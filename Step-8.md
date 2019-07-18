@@ -53,3 +53,7 @@ SPBanner.Configuration.uninstall();
 ```
 
 [[https://github.com/gunjandatta/sp-banner-2013/blob/master/images/uninstallSolution.png|alt=uninstall solution]]
+
+## [SPFx IE Banner](https://github.com/gunjandatta/sp-banner/wiki) (Modern Pages)
+
+The [SPFx IE Banner](https://github.com/gunjandatta/sp-banner/wiki) is the next part of this solution that will target the modern pages.
