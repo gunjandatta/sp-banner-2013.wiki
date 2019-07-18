@@ -8,7 +8,7 @@ Now that we have built the solution, we'll demo it in SharePoint Online. These s
 
 The custom action's configuration has the ```sp-banner.js``` file in the ```/clientsideassets/sp-banner``` folder. Copy the file to the this folder.
 
-### Message File
+### Message File _(message.html)_
 
 Create a message file that contains the html you want to displayed in the banner. Save this file in the ```/clientsideassets/sp-banner``` folder.
 
