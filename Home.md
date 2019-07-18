@@ -1,6 +1,6 @@
 # SharePoint 2013/Online IE Banner
 
-This demo will give a step-by-step tutorial of creating a custom banner that displays in IE only.
+This demo will give a step-by-step tutorial of creating a custom banner that displays in IE only. This solution will target the classic pages. [IE Banner SPFx](https://github.com/gunjandatta/sp-banner/wiki) will target modern pages.
 
 ## Required Tools
 
