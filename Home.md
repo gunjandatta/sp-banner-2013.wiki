@@ -2,6 +2,8 @@
 
 This demo will give a step-by-step tutorial of creating a custom banner that displays in IE only. This solution will target the classic pages. [IE Banner SPFx](https://github.com/gunjandatta/sp-banner/wiki) will target modern pages.
 
+[[https://github.com/gunjandatta/sp-banner-2013/blob/master/images/ie-banner.png|alt=ie banner]]
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
